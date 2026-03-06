@@ -60,10 +60,3 @@ git push origin feature/add-turbo-boost
 
 
 
-
-
-<footer>
-&copy; 2026 TurboSkate Project
-</footer>
-
-
