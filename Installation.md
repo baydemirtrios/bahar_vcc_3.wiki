@@ -14,3 +14,7 @@ cd bahar_vcc_3
 Open the project in your preferred development environment (for example, VS Code).
 
 Run the project depending on the programming language or framework used.
+
+
+
+© 2026 TurboSkate Project
